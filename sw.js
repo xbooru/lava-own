@@ -1,4 +1,4 @@
-const CACHE = 'lava-own-v3';
+const CACHE = 'lava-own-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
